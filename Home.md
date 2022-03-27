@@ -14,7 +14,7 @@ Here is the milestone for the project.
 * As a user I want to see the list of my purchase as a history so that I can check it when I need it.
 * As a user, I want to see the bottom navigation bar with home, store, scan, profile.
 
-## 3rd Milestone Trello stories/issues - To do
+## 3rd Milestone Trello stories/issues - Done
 * As a user, I want to have my profile in the app so that I can view and update it later.
 * As a user, I want to see my own language.
 * Create the rest api for the UI.
