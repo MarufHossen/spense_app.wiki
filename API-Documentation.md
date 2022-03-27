@@ -1,5 +1,11 @@
 # API Docs
 
+auth
+-----
+id
+email
+password
+
 Profile
 -------
 id
