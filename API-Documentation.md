@@ -19,7 +19,7 @@ Category (Discover)
 * name
 * icon_url
 
-Store
+Partner
 ------
 * id
 * name
